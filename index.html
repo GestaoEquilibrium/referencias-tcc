@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referências do TCC</title>
+<meta name="claude:search" content="Lista completa das referências bibliográficas de um trabalho de conclusão de curso em Psicologia sobre diagnóstico tardio do autismo e trabalho, em formato ABNT. O leitor busca por autor ou termo, filtra os estudos incluídos na revisão e abre cada artigo pelo link do DOI. Capa em azul com formas arredondadas, como a capa dos slides, e cartões de referência para leitura no celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Inter:wght@400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: acadêmico e acolhedor, igual aos slides da apresentação
+   IDEA: a capa dos slides vira a capa da bibliografia
+   PICTURE: faixa azul com os quadrados arredondados girados, depois cartões de referência
+   COLOUR and TYPE: azul #133d6e→#1f5fa3, céu #9fd3f5, branco; Quicksand + Inter + Dancing Script
+   LAYOUT: capa de largura total, coluna de leitura de até 820px */
+:root{color-scheme:light dark;--bg:light-dark(#f2f6fb,#0c1a2c);--card:light-dark(#ffffff,#132a45);--ink:light-dark(#10233b,#e8f0fa);--mute:light-dark(#5a6b80,#9fb3c9);--line:light-dark(#dce6f1,#22405f);--blue:light-dark(#1a5296,#8cc8f2);--sky:#9fd3f5;--chip:light-dark(#e4f1fc,#1b3c60)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#123a6a 0%,#1a4f8c 55%,#2166ad 100%);padding:clamp(40px,7vw,88px) max(6vw,20px) clamp(56px,8vw,96px)}
+.sq{position:absolute;border-radius:22%;background:rgba(255,255,255,.09);pointer-events:none}
+.s1{width:min(36vw,330px);aspect-ratio:1;right:-4%;top:-12%;transform:rotate(20deg)}
+.s2{width:min(28vw,250px);aspect-ratio:1;right:-6%;top:42%;transform:rotate(-12deg)}
+.s3{width:min(30vw,270px);aspect-ratio:1;right:16%;bottom:-30%;transform:rotate(32deg)}
+.hin{position:relative;max-width:820px;margin:0 auto}
+.kick{font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin:0 0 14px}
+.hero h1{font:700 clamp(40px,8vw,64px)/1.02 Quicksand,Inter,sans-serif;margin:0}
+.script{font:600 clamp(26px,5vw,38px)/1.2 "Dancing Script",cursive;color:var(--sky);margin:6px 0 26px}
+.work{font:600 clamp(18px,2.6vw,22px)/1.35 Quicksand,Inter,sans-serif;margin:0 0 22px;max-width:36ch;text-wrap:balance}
+.who{display:flex;flex-wrap:wrap;gap:16px 48px;font-size:15px}
+.who b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:4px;font-weight:600}
+.inst{margin:22px 0 0;font-size:14px;color:rgba(255,255,255,.7)}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px}
+.stat strong{font:700 26px/1 Quicksand,sans-serif;display:block}
+.stat span{font-size:13px;color:rgba(255,255,255,.8)}
+</style>
+<header class="hero">
+<div class="sq s1"></div><div class="sq s2"></div><div class="sq s3"></div>
+<div class="hin">
+<p class="kick">TCC · Psicologia</p>
+<h1>Referências</h1>
+<p class="script">uma revisão narrativa</p>
+<p class="work">Diagnóstico tardio e trajetórias profissionais de adultos com TEA</p>
+<div class="who">
+<div><b>Autoras</b>Michele Lopes Cavalcante<br>Michele Cristina dos Reis Faria Marques</div>
+<div><b>Orientação</b>Profa. Ma. Bruna Marina Melo Martins</div>
+</div>
+<p class="inst">Faculdade Presidente Antônio Carlos de Uberlândia (UNIPAC) · Uberlândia, MG · 2026</p>
+<div class="stats">
+<div class="stat"><strong id="nTot">38</strong><span>referências</span></div>
+<div class="stat"><strong>12</strong><span>estudos incluídos na revisão</span></div>
+</div>
+</div>
+</header>
+
+<style>
+main{max-width:820px;margin:0 auto;padding:0 max(5vw,16px) 56px}
+.tools{position:relative;margin-top:-28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-wrap:wrap;gap:10px;box-shadow:0 12px 30px -18px rgba(16,40,80,.45)}
+.tools input{flex:1 1 220px;font:16px Inter,sans-serif;padding:0 14px;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.seg{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:3px;gap:3px}
+.seg button{font:600 14px Inter,sans-serif;border:0;border-radius:9px;background:transparent;color:var(--mute);padding:0 14px;min-height:38px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#1a5296;color:#fff}
+.tools input:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.count{font-size:14px;color:var(--mute);margin:18px 4px 10px}
+</style>
+<main>
+<div class="tools">
+<input id="q" type="search" placeholder="Buscar autor, título ou ano" aria-label="Buscar nas referências">
+<div class="seg" role="group" aria-label="Filtro">
+<button id="fAll" aria-pressed="true">Todas</button>
+<button id="fInc" aria-pressed="false">Incluídos na revisão</button>
+</div>
+</div>
+<p class="count" id="count"></p>
+
+<style>
+ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+.n{font:700 15px/1 Quicksand,sans-serif;color:var(--blue);background:var(--chip);border-radius:10px;width:34px;height:34px;display:grid;place-items:center;grid-row:span 2}
+li.inc{border-color:light-dark(#9cc9ee,#3a6d9c);box-shadow:inset 4px 0 0 #2a7bc6}
+.ref{font-size:15.5px;line-height:1.6;overflow-wrap:anywhere}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.tag{background:var(--chip);color:var(--blue);border-radius:99px;padding:4px 11px;font-weight:600;font-size:12.5px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px;border-radius:10px;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink)}
+.btn.go{background:#1a5296;border-color:#1a5296;color:#fff}
+.empty{display:block;text-align:center;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin-top:28px;text-align:center}
+@media(max-width:520px){li{grid-template-columns:1fr}.n{grid-row:auto;width:30px;height:30px;font-size:13px}}
+</style>
+<ol id="list"></ol>
+<p class="note">Referências em formato ABNT. Os estudos “incluídos na revisão” formam a amostra de 12 artigos analisados no trabalho.</p>
+</main>
+
+<script>
+{
+const R=[
+{i:0,t:"AMERICAN PSYCHIATRIC ASSOCIATION. <b>Manual diagnóstico e estatístico de transtornos mentais: DSM-5-TR</b>. 5. ed., texto revisado. Porto Alegre: Artmed, 2023."},
+{i:0,d:"10.1177/1362361318818167",t:"AU-YEUNG, Sheena K. et al. Experience of mental health diagnosis and perceived misdiagnosis in autistic, possibly autistic and non-autistic adults. <b>Autism</b>, London, v. 23, n. 6, p. 1508-1518, 2019."},
+{i:1,d:"10.1590/s0104-71832016000200012",t:"AYDOS, Valéria. Agência e subjetivação na gestão de pessoas com deficiência: a inclusão no mercado de trabalho de um jovem diagnosticado com autismo. <b>Horizontes Antropológicos</b>, Porto Alegre, v. 22, n. 46, p. 329-358, jul./dez. 2016."},
+{i:0,d:"10.1007/s10803-014-2112-z",t:"BALDWIN, Susanna; COSTLEY, Debra; WARREN, Anthony. Employment activities and experiences of adults with high-functioning autism and Asperger’s disorder. <b>Journal of Autism and Developmental Disorders</b>, New York, v. 44, n. 10, p. 2440-2449, 2014."},
+{i:0,d:"10.1007/s10803-016-2872-8",t:"BARGIELA, Sarah; STEWARD, Robyn; MANDY, William. The experiences of late-diagnosed women with autism spectrum conditions: an investigation of the female autism phenotype. <b>Journal of Autism and Developmental Disorders</b>, New York, v. 46, n. 10, p. 3281-3294, 2016."},
+{i:1,d:"10.1590/1679-395120220061",t:"BASTO, Ana Teresa Oliveira da Silva; CEPELLOS, Vanessa Martines. Autismo nas organizações: percepções e ações para inclusão do ponto de vista de gestores. <b>Cadernos EBAPE.BR</b>, Rio de Janeiro, v. 21, n. 1, e2022-0061, 2023."},
+{i:0,d:"10.5752/P.1984-6606.2021v21n60p114-141",t:"BIDART, Hozana Teixeira; SANTOS, Cynthia Adrielle da Silva. Autismo e mercado de trabalho: a percepção do autista sobre suas competências profissionais. <b>Revista Economia &amp; Gestão</b>, Belo Horizonte, v. 21, n. 60, p. 114-141, 2021."},
+{i:0,u:"https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",t:"BRASIL. <b>Lei nº 8.213, de 24 de julho de 1991</b>. Dispõe sobre os Planos de Benefícios da Previdência Social e dá outras providências. Brasília, DF: Presidência da República, 1991."},
+{i:0,u:"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm",t:"BRASIL. <b>Lei nº 12.764, de 27 de dezembro de 2012</b>. Institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista; e altera o § 3º do art. 98 da Lei nº 8.112, de 11 de dezembro de 1990. Brasília, DF: Presidência da República, 2012."},
+{i:0,u:"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",t:"BRASIL. <b>Lei nº 13.146, de 6 de julho de 2015</b>. Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). Brasília, DF: Presidência da República, 2015."},
+{i:0,t:"DEJOURS, Christophe. <b>Trabalho vivo</b>: trabalho e emancipação. Brasília: Paralelo 15, 2012."},
+{i:0,d:"10.1007/s00406-020-01189-w",t:"FUSAR-POLI, Laura et al. Missed diagnoses and misdiagnoses of adults with autism spectrum disorder. <b>European Archives of Psychiatry and Clinical Neuroscience</b>, Berlin, v. 272, n. 2, p. 187-198, 2022."},
+{i:1,d:"10.33448/rsd-v11i14.36598",t:"GARBIN, Cléa Adas Saliba et al. Autismo e os entraves no mercado de trabalho em um município de grande porte. <b>Research, Society and Development</b>, Vargem Grande Paulista, v. 11, n. 14, e566111436598, 2022."},
+{i:0,d:"10.1111/jcpp.13176",t:"HAPPÉ, Francesca; FRITH, Uta. Annual Research Review: looking back to look forward – changes in the concept of autism and implications for future research. <b>Journal of Child Psychology and Psychiatry</b>, Oxford, v. 61, n. 3, p. 218-232, 2020."},
+{i:0,d:"10.1016/j.rasd.2019.01.006",t:"HAYWARD, Susan M.; MCVILLY, Keith R.; STOKES, Mark A. Autism and employment: what works. <b>Research in Autism Spectrum Disorders</b>, Amsterdam, v. 60, p. 48-58, 2019."},
+{i:0,d:"10.1017/S0033291718002283",t:"HOLLOCKS, Matthew J. et al. Anxiety and depression in adults with autism spectrum disorder: a systematic review and meta-analysis. <b>Psychological Medicine</b>, Cambridge, v. 49, n. 4, p. 559-572, 2019."},
+{i:0,d:"10.1007/s10803-017-3166-5",t:"HULL, Laura et al. “Putting on my best normal”: social camouflaging in adults with autism spectrum conditions. <b>Journal of Autism and Developmental Disorders</b>, New York, v. 47, n. 8, p. 2519-2534, 2017."},
+{i:0,d:"10.1177/13623613231220419",t:"KIEHL, Ingrid; PEASE, Ruby; HACKMANN, Corinna. The adult experience of being diagnosed with autism spectrum disorder: a qualitative meta-synthesis. <b>Autism</b>, London, v. 28, n. 5, p. 1060-1074, 2024."},
+{i:0,d:"10.1016/S2215-0366(15)00277-1",t:"LAI, Meng-Chuan; BARON-COHEN, Simon. Identifying the lost generation of adults with autism spectrum conditions. <b>The Lancet Psychiatry</b>, London, v. 2, n. 11, p. 1013-1027, 2015."},
+{i:0,d:"10.1177/1362361319853442",t:"LEEDHAM, Alexandra et al. “I was exhausted trying to figure it out”: the experiences of females receiving an autism diagnosis in middle to late adulthood. <b>Autism</b>, London, v. 24, n. 1, p. 135-146, 2020."},
+{i:0,d:"10.1177/13623613211050694",t:"LILLEY, Rozanna et al. “A way to be me”: autobiographical reflections of autistic adults diagnosed in mid-to-late adulthood. <b>Autism</b>, London, v. 26, n. 6, p. 1395-1408, 2022."},
+{i:0,d:"10.1016/S0140-6736(21)01541-5",t:"LORD, Catherine et al. The Lancet Commission on the future of care and clinical research in autism. <b>The Lancet</b>, London, v. 399, n. 10321, p. 271-334, 2022."},
+{i:1,d:"10.1371/journal.pone.0147040",t:"LORENZ, Timo et al. Autism and overcoming job barriers: comparing job-related barriers and possible solutions in and outside of autism-specific employment. <b>PLoS ONE</b>, San Francisco, v. 11, n. 1, e0147040, 2016."},
+{i:0,d:"10.1177/1362361320981319",t:"MARAS, Katie et al. Ameliorating the disadvantage for autistic job seekers: an initial evaluation of adapted employment interview questions. <b>Autism</b>, London, v. 25, n. 4, p. 1060-1075, 2021."},
+{i:1,d:"10.17159/2310-3833/2023/vol53n1a3",t:"MHLEKWA, Bonang Sylvia; FRANZSEN, Denise; KOCH, Lyndsay. The needs of individuals with autism spectrum disorder when transitioning into the labour market. <b>South African Journal of Occupational Therapy</b>, Pretoria, v. 53, n. 1, p. 8-18, 2023."},
+{i:1,d:"10.1590/s1413-65382519000400012",t:"OLIVATI, Ana Gabriela; LEITE, Lucia Pereira. Experiências acadêmicas de estudantes universitários com transtornos do espectro autista: uma análise interpretativa dos relatos. <b>Revista Brasileira de Educação Especial</b>, Bauru, v. 25, n. 4, p. 729-746, out./dez. 2019."},
+{i:0,d:"10.1017/S1745855209990287",t:"ORTEGA, Francisco. The cerebral subject and the challenge of neurodiversity. <b>BioSocieties</b>, London, v. 4, n. 4, p. 425-445, 2009."},
+{i:0,d:"10.1177/1362361309103795",t:"PUNSHON, Clare; SKIRROW, Paul; MURPHY, Glynis. The ‘not guilty verdict’: psychological reactions to a diagnosis of Asperger syndrome in adulthood. <b>Autism</b>, London, v. 13, n. 3, p. 265-283, 2009."},
+{i:0,d:"10.1089/aut.2019.0079",t:"RAYMAKER, Dora M. et al. “Having all of your internal resources exhausted beyond measure and being left with no clean-up crew”: defining autistic burnout. <b>Autism in Adulthood</b>, New Rochelle, v. 2, n. 2, p. 132-143, 2020."},
+{i:0,d:"10.1007/s10803-021-04904-1",t:"ROSEN, Nicole E.; LORD, Catherine; VOLKMAR, Fred R. The diagnosis of autism: from Kanner to DSM-III to DSM-5 and beyond. <b>Journal of Autism and Developmental Disorders</b>, New York, v. 51, n. 12, p. 4253-4270, 2021."},
+{i:1,d:"10.1590/1980-54702024v30e0182",t:"SANTOS, Laura Marques et al. Neurodiversidade na vida acadêmica de uma estudante de medicina com transtorno do espectro autista. <b>Revista Brasileira de Educação Especial</b>, Corumbá, v. 30, e0182, 2024."},
+{i:0,d:"10.1038/srep40700",t:"SASSON, Noah J. et al. Neurotypical peers are less willing to interact with those with autism based on thin slice judgments. <b>Scientific Reports</b>, London, v. 7, art. 40700, 2017."},
+{i:1,d:"10.1109/RO-MAN57019.2023.10309611",t:"SHAHVERDI, Pourya et al. Robot-mediated job interview training for individuals with ASD: a pilot study. In: IEEE INTERNATIONAL CONFERENCE ON ROBOT AND HUMAN INTERACTIVE COMMUNICATION (RO-MAN), 32., 2023, Busan. <b>Proceedings</b> [...]. Busan: IEEE, 2023. p. 564-570."},
+{i:1,d:"10.56238/levv16n47-067",t:"SILVA, Roberta Pereira da; ANDRADE, Henry Guilherme Ferreira. A inclusão da pessoa com deficiência: análise da inclusão das pessoas com Transtorno do Espectro Autista-TEA no mercado de trabalho em Dom Eliseu-PA. <b>Lumen et Virtus</b>, São José dos Pinhais, v. 16, n. 47, p. 3861-3874, 2025."},
+{i:1,d:"10.1590/2175-35392020217618",t:"SILVA, Solange Cristina da et al. Estudantes com transtorno do espectro autista no ensino superior: analisando dados do INEP. <b>Psicologia Escolar e Educacional</b>, São Paulo, v. 24, e217618, 2020."},
+{i:1,d:"10.1590/2175-35392023-238308",t:"SILVEIRA, Victoria Gimenez et al. Planejamento educacional individualizado de estudante com autismo na universidade. <b>Psicologia Escolar e Educacional</b>, São Paulo, v. 27, e238308, 2023."},
+{i:0,d:"10.1080/21642850.2019.1684920",t:"STAGG, Steven D.; BELCHER, Hannah. Living with autism without knowing: receiving a diagnosis in later life. <b>Health Psychology and Behavioral Medicine</b>, Abingdon, v. 7, n. 1, p. 348-361, 2019."},
+{i:0,d:"10.1177/1044207320919945",t:"TOMCZAK, Michał T. Employees with autism spectrum disorders in the digitized work environment: perspectives for the future. <b>Journal of Disability Policy Studies</b>, Thousand Oaks, v. 31, n. 4, p. 195-205, 2021."},
+{i:1,d:"10.1590/1980-54702020v26e0060",t:"VASCONCELLOS, Simone Pinto; RAHME, Mônica Maria Farid; GONÇALVES, Taísa Grasiela Gomes Liduenha. Transtorno do espectro autista e práticas educativas na educação profissional. <b>Revista Brasileira de Educação Especial</b>, Bauru, v. 26, n. 4, p. 555-566, out./dez. 2020."}
+];
+const list=document.getElementById('list'),q=document.getElementById('q'),cnt=document.getElementById('count'),fA=document.getElementById('fAll'),fI=document.getElementById('fInc');
+document.getElementById('nTot').textContent=R.length;
+let onlyInc=false;
+const plain=h=>{const e=document.createElement('div');e.innerHTML=h;return e.textContent};
+const lk=r=>r.d?'https://doi.org/'+r.d:r.u;
+const full=r=>{let s=plain(r.t);if(r.d)s+=' DOI: '+r.d+'.';if(lk(r))s+=' Disponível em: '+lk(r)+'. Acesso em: 26 nov. 2026.';return s};
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+function render(){
+ const term=norm(q.value.trim());
+ const rows=R.map((r,k)=>({r,k})).filter(({r})=>(!onlyInc||r.i)&&(!term||norm(full(r)).includes(term)));
+ cnt.textContent='Mostrando '+rows.length+' de '+R.length+' referências';
+ list.innerHTML=rows.length?rows.map(({r,k})=>{const l=lk(r);return '<li class="'+(r.i?'inc':'')+'"><span class="n">'+(k+1)+'</span><div><div class="ref">'+r.t+'</div><div class="meta">'+(l?'<a class="btn go" href="'+l+'" target="_blank" rel="noopener">'+(r.d?'Abrir artigo':'Abrir lei')+' ↗</a>':'')+'<button class="btn" data-k="'+k+'">Copiar</button>'+(r.i?'<span class="tag">Incluído na revisão</span>':'')+'</div></div></li>'}).join(''):'<li class="empty">Nenhuma referência encontrada.</li>';
+}
+list.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;navigator.clipboard.writeText(full(R[+b.dataset.k])).then(()=>{b.textContent='Copiada ✓';setTimeout(()=>b.textContent='Copiar',1500)}).catch(()=>{b.textContent='Não copiou'})});
+q.addEventListener('input',render);
+fA.addEventListener('click',()=>{onlyInc=false;fA.setAttribute('aria-pressed','true');fI.setAttribute('aria-pressed','false');render()});
+fI.addEventListener('click',()=>{onlyInc=true;fI.setAttribute('aria-pressed','true');fA.setAttribute('aria-pressed','false');render()});
+render();
+}
+</script>
+</body>
+</html>
